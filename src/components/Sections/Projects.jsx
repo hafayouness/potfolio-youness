@@ -143,7 +143,7 @@ const Projects = () => {
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center space-x-2 text-gray-text hover:text-primary text-sm"
+                    className="flex items-center space-x-2 text-gray-text hover:text-primary text-sm transition-colors"
                   >
                     <FiGithub size={16} />
                     <span>{t("projects.github")}</span>
@@ -153,6 +153,44 @@ const Projects = () => {
             </AnimatedSection>
           ))}
         </div>
+
+        {/* ── Bouton voir tous les projets GitHub ── */}
+        <AnimatedSection className="text-center mt-12">
+          <motion.a
+            href="https://github.com/hafayouness?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl border-2 border-dark-text text-dark-text font-semibold text-base hover:bg-dark-text hover:text-white transition-all duration-300"
+            whileHover={{ scale: 1.04, y: -2 }}
+            whileTap={{ scale: 0.97 }}
+          >
+            {/* icône GitHub qui tourne lentement */}
+            <motion.span
+              animate={{ rotate: [0, 360] }}
+              transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
+              className="inline-block"
+            >
+              <FiGithub size={20} />
+            </motion.span>
+
+            {language === "fr"
+              ? "Voir tous mes projets sur GitHub"
+              : "View all my projects on GitHub"}
+
+            {/* flèche qui rebondit */}
+            <motion.span
+              animate={{ x: [0, 5, 0] }}
+              transition={{
+                duration: 1.2,
+                repeat: Infinity,
+                ease: "easeInOut",
+              }}
+              className="inline-block"
+            >
+              →
+            </motion.span>
+          </motion.a>
+        </AnimatedSection>
       </div>
     </section>
   );

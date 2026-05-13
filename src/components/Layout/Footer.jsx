@@ -94,9 +94,7 @@ const Footer = () => {
 
         <div className="pt-6 border-t text-center">
           <p className="text-gray-text text-sm">
-            © {currentYear} Youness.dev · {t("footer.rights")} |{" "}
-            {t("footer.made")}{" "}
-            <FiHeart className="inline text-red-500" size={14} />
+            © {currentYear} YounessHafa· {t("footer.rights")}
           </p>
         </div>
       </div>

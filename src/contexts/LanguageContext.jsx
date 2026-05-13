@@ -218,7 +218,6 @@ const translations = {
       follow: "Follow me",
 
       rights: "All rights reserved.",
-      made: "Made with ❤️ for code",
 
       links: {
         home: "Home",
